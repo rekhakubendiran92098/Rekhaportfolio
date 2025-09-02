@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>N. Pooja Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">N. Pooja</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#certificate" class="nav-link">Certificate</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section home-section">
+      <div class="container">
+        <h1>Welcome to N. Pooja's Portfolio</h1>
+        <p>Creative developer and problem solver passionate about crafting modern web experiences.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>Hi! I'm N. Pooja, a passionate web developer with expertise in front-end and back-end technologies. I love turning ideas into reality through clean and efficient code.</p>
+      </div>
+    </section>
+
+    <section id="certificate" class="section certificate-section">
+      <div class="container">
+        <h2>Certificate</h2>
+        <ul class="certificate-list">
+          <li>Web Development Bootcamp - ABC Academy</li>
+          <li>JavaScript Mastery - XYZ Institute</li>
+          <li>Responsive Design Certification - CodeSchool</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-list">
+          <div class="skill-item">
+            <h3>HTML</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h3>CSS</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h3>JavaScript</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <h3>React</h3>
+            <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contact-form" action="#" method="POST">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+        <p id="form-message"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 N. Pooja. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
